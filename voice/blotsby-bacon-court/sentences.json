@@ -1,0 +1,68 @@
+{
+ "sentences": [
+  {
+   "text": "[amused] Go a year without regretting your marriage, and this English town gives you half a pig.",
+   "t0": 0,
+   "t1": 5.248,
+   "voice": "lucian"
+  },
+  {
+   "text": "The story goes, a lord came to the monks in disguise, swearing he'd never once regretted his wife.",
+   "t0": 5.698,
+   "t1": 11.444,
+   "voice": "lucian"
+  },
+  {
+   "text": "But how do you prove you never regretted it?",
+   "t0": 11.894,
+   "t1": 13.948,
+   "voice": "lucian"
+  },
+  {
+   "text": "You go to court.",
+   "t0": 14.398,
+   "t1": 15.531,
+   "voice": "lucian"
+  },
+  {
+   "text": "A judge, a lawyer trying to prove you fought, and a jury of twelve people who have never been married.",
+   "t0": 15.981,
+   "t1": 21.343,
+   "voice": "lucian"
+  },
+  {
+   "text": "Win, and you're carried through town on a chair.",
+   "t0": 21.793,
+   "t1": 24.292,
+   "voice": "lucian"
+  },
+  {
+   "text": "Lose, and you walk behind it.",
+   "t0": 24.742,
+   "t1": 26.754,
+   "voice": "lucian"
+  },
+  {
+   "text": "One winner carried his bacon all the way home to Norwich.",
+   "t0": 27.204,
+   "t1": 30.333,
+   "voice": "lucian"
+  },
+  {
+   "text": "Legend says that's why we bring home the bacon.",
+   "t0": 30.783,
+   "t1": 33.25,
+   "voice": "lucian"
+  },
+  {
+   "text": "[curious] So could you and your partner swear it, kneeling on sharp stones?",
+   "t0": 33.8,
+   "t1": 38.355,
+   "voice": "lucian"
+  }
+ ],
+ "sr": 32000,
+ "voice": "lucian",
+ "seconds": 38.35,
+ "wpm": 178.3
+}
