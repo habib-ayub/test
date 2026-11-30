@@ -1,0 +1,63 @@
+{
+ "sentences": [
+  {
+   "text": "[matter-of-fact] This factory clock ran fast every morning and slow every night, and the workers knew why.",
+   "t0": 0.0,
+   "t1": 5.637,
+   "voice": "lucian"
+  },
+  {
+   "text": "You see, in the eighteen hundreds, mill bosses moved the hands so you started early and left late, for free.",
+   "t0": 6.137,
+   "t1": 12.943,
+   "voice": "lucian"
+  },
+  {
+   "text": "[lowering their voice] And a worker caught with his own watch could get sacked.",
+   "t0": 13.443,
+   "t1": 17.174,
+   "voice": "lucian"
+  },
+  {
+   "text": "So how do you beat the man who owns the clock?",
+   "t0": 17.674,
+   "t1": 20.056,
+   "voice": "lucian"
+  },
+  {
+   "text": "Then in eighteen eighty-eight, a New York jeweler built a clock nobody could fiddle with.",
+   "t0": 20.556,
+   "t1": 25.132,
+   "voice": "lucian"
+  },
+  {
+   "text": "Every worker got a key, and turning it stamped the exact minute on paper.",
+   "t0": 25.632,
+   "t1": 29.762,
+   "voice": "lucian"
+  },
+  {
+   "text": "Now the boss couldn't steal your minutes, but two minutes late was printed in ink.",
+   "t0": 30.262,
+   "t1": 33.886,
+   "voice": "lucian"
+  },
+  {
+   "text": "That jeweler's company became part of IBM.",
+   "t0": 34.386,
+   "t1": 37.01,
+   "voice": "lucian"
+  },
+  {
+   "text": "[deadpan] I think that clock was built to catch you, not to save you.",
+   "t0": 37.56,
+   "t1": 40.528,
+   "voice": "lucian"
+  }
+ ],
+ "sr": 32000,
+ "voice": "lucian",
+ "seconds": 40.53,
+ "wpm": 180.6,
+ "words": 122
+}
