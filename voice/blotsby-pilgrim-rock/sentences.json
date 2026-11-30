@@ -1,0 +1,69 @@
+{
+ "sentences": [
+  {
+   "text": "[matter-of-fact] The Pilgrims landed in sixteen twenty.",
+   "t0": 0.0,
+   "t1": 2.449,
+   "voice": "lucian"
+  },
+  {
+   "text": "Nobody mentioned this rock for a hundred and twenty-one years.",
+   "t0": 2.899,
+   "t1": 5.762,
+   "voice": "lucian"
+  },
+  {
+   "text": "Not one Pilgrim wrote about a rock.",
+   "t0": 6.212,
+   "t1": 8.482,
+   "voice": "lucian"
+  },
+  {
+   "text": "Then in seventeen forty-one, the town was about to build a dock over that beach, and a ninety-four-year-old man asked to be carried down first.",
+   "t0": 8.932,
+   "t1": 16.413,
+   "voice": "lucian"
+  },
+  {
+   "text": "He pointed at a boulder and said his father told him this was where the Pilgrims landed.",
+   "t0": 16.863,
+   "t1": 21.239,
+   "voice": "lucian"
+  },
+  {
+   "text": "So was his father there?",
+   "t0": 21.689,
+   "t1": 22.824,
+   "voice": "lucian"
+  },
+  {
+   "text": "[slightly surprised] No, he arrived three years later.",
+   "t0": 23.274,
+   "t1": 26.362,
+   "voice": "lucian"
+  },
+  {
+   "text": "So the town dragged it to the square, and it snapped in half.",
+   "t0": 26.812,
+   "t1": 30.113,
+   "voice": "lucian"
+  },
+  {
+   "text": "And tourists chipped off so many pieces that only about a third is left.",
+   "t0": 30.563,
+   "t1": 35.005,
+   "voice": "lucian"
+  },
+  {
+   "text": "[deadpan, dry humor] I think it's just an old man's favorite boulder, and a whole country believed him.",
+   "t0": 35.555,
+   "t1": 40.132,
+   "voice": "lucian"
+  }
+ ],
+ "sr": 32000,
+ "voice": "lucian",
+ "seconds": 40.13,
+ "wpm": 176.4,
+ "words": 118
+}
